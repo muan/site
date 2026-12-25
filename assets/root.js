@@ -1,7 +1,7 @@
 function settime() {
   const timestamp = document.querySelector('[data-timestamp-text]')
   if (!timestamp || !('Intl' in window)) return
-  const timeZone = document.querySelector('html').gettAttribute('data-tz')
+  const timeZone = document.querySelector('html').getAttribute('data-tz')
   if (!timeZone) return
 
   const options = {
