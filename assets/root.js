@@ -1,10 +1,11 @@
 function settime() {
   const timestamp = document.querySelector('[data-timestamp-text]')
   if (!timestamp || !('Intl' in window)) return
+  const timeZone = document.getAttribute('html[data-tz]')
+  if (!timeZone) return
 
   const options = {
-    timeZone: "Europe/Berlin",
-    // timeZone: "Asia/Taipei",
+    timeZone,
     timeStyle: "short",
     hour12: false
   }
