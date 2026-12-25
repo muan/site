@@ -3,6 +3,11 @@ description:      Mu-An Chiou's home page on the World Wide Web.
 url:              https://muan.co
 permalink:        /posts/:title
 timezone:         Asia/Taipei
+
+recent_date: "2026/12/25"
+currentTz:        Asia/Taipei
+# currentTz:        Europe/Berlin
+
 sass:
   sass_dir: assets
   style: :compressed
@@ -64,4 +69,3 @@ markdown: CommonMarkGhPages
 commonmark:
   options: ["UNSAFE", "HARDBREAKS"]
   extensions: ["strikethrough", "autolink", "table"]
-recent_date: "2026/08/04"
