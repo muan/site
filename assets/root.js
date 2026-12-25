@@ -10,7 +10,6 @@ function settime() {
     hour12: false
   }
 
-  // https://gist.github.com/muan/e7414b6241f088090acd916ed965540e
   let time = new Intl.DateTimeFormat(navigator.language || "zh-TW", options).format(new Date())
 
   // Setting interpolated string instead of just the time because
